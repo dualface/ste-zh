@@ -1,8 +1,16 @@
+<div align="center">
+
+<img src="docs/images/ste-zh-icon.svg" alt="ste-zh logo" width="128">
+
 # ste-zh：简化技术中文规范
 
-**语言 / Language：** 简体中文 | [繁體中文](https://github.com/dualface/ste-zht)
+借鉴航空与工业界严谨的 **ASD-STE100**（Simplified Technical English）原则，约束 AI Agent 用清晰、严密且无歧义的简体中文汇报工作结果。
 
-一个面向 AI Agent 的任务汇报规范 skill。借鉴航空与工业界严谨的 **ASD-STE100**（Simplified Technical English，简化技术英语）原则，约束 Agent 用清晰、严密且无歧义的中文汇报工作结果。
+**简体中文** | [繁體中文](https://github.com/dualface/ste-zht)
+
+</div>
+
+[![ste-zh - 简化技术中文规范 Agent Skill](docs/star-please.png)](https://github.com/dualface/ste-zh)
 
 Agent 的日常汇报常常过程冗长、推测含糊，或者漏掉关键的验证证据。显式激活 `ste-zh` 后，Agent 将遵循受控中文规范进行汇报：**关键信息先行、实证说话、状态固定、一目了然**。未激活时，任何回复都不受影响。
 
@@ -154,10 +162,12 @@ git clone https://github.com/dualface/ste-zh.git ~/.workbuddy/skills/ste
 
 ---
 
-## 作者的其他项目
+## 关于作者与更多项目
 
-欢迎体验作者 [dualface](https://dualface.dev/) 的其他项目：
+作者：**dualface** — [个人主页](https://dualface.dev/) | [X (@dualface)](https://x.com/dualface) | [电子邮件](mailto:dualface@gmail.com)
 
-- [Kander](https://github.com/dualface/kander)：规则驱动的多 Agent 看板调度，内置独立审核与交付门禁。
-- [Ullage](https://github.com/dualface/ullage-cli)：本地守护进程 + CLI，查看 Claude、ChatGPT、Grok、Cursor 等订阅的用量。
 - [QuickTUI](https://quicktui.ai/)：手机上的完整终端，适用于任何编码 Agent。自托管直连，单台主机免费。
+- [Kander](https://github.com/dualface/kander)：强规则驱动的多 Agent 看板调度，内置独立审核与交付门禁。
+- [craft-skills](https://github.com/dualface/craft-skills)：面向 AI 编码 Agent 的纯文本工程与产品打磨 Skills（代码正确性、界面文案、UI 交互精修）。
+- [ste-zht](https://github.com/dualface/ste-zht)：ASD-STE100 简化技术中文规范的繁体中文（台灣用語）版本。
+- [Ullage](https://github.com/dualface/ullage-cli)：本地守护进程 + CLI，查看 Claude、ChatGPT、Grok、Cursor 等订阅的用量。
